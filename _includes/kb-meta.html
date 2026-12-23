@@ -1,0 +1,19 @@
+{% if page.status or page.difficulty or page.verified_at or page.applies_to or page.source %}
+<div class="kb-meta">
+  {% if page.status %}<span class="kb-chip kb-status-{{ page.status }}">状态：{{ page.status }}</span>{% endif %}
+  {% if page.difficulty %}<span class="kb-chip">难度：{{ page.difficulty }}</span>{% endif %}
+  {% if page.verified_at %}<span class="kb-chip">验证日期：{{ page.verified_at }}</span>{% endif %}
+  {% if page.last_reviewed %}<span class="kb-chip">复核日期：{{ page.last_reviewed }}</span>{% endif %}
+  {% if page.applies_to %}<span class="kb-chip">适用范围：{{ page.applies_to | join: "、" }}</span>{% endif %}
+  {% if page.source %}<span class="kb-chip">来源：{{ page.source }}</span>{% endif %}
+</div>
+<style>
+.kb-meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px;}
+.kb-chip{display:inline-block;border:1px solid #d5e1dd;background:#f3f8f6;color:#33443f;border-radius:999px;padding:3px 10px;font-size:12px;line-height:1.5;}
+.kb-status-verified{background:#e7f6ec;border-color:#bbf7d0;color:#166534;}
+.kb-status-reviewed{background:#eaf1ff;border-color:#bfdbfe;color:#1d4ed8;}
+.kb-status-draft{background:#fef3c7;border-color:#fde68a;color:#92400e;}
+.kb-status-needs-recheck{background:#fff7ed;border-color:#fed7aa;color:#9a3412;}
+.kb-status-archived{background:#f1f5f9;border-color:#cbd5e1;color:#475569;}
+</style>
+{% endif %}

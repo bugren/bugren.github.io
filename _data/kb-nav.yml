@@ -1,0 +1,33 @@
+domains:
+  - slug: fire-hvac
+    title: 消防弱电 / 暖通
+    url: /kb/fire-hvac/
+    description: 现场现象、信息收集、排查步骤、验证结果和升级条件。
+  - slug: implementation-support
+    title: 实施与技术支持
+    url: /kb/implementation-support/
+    description: 工单分诊、远程协助、现场实施、验收交接和客户沟通。
+  - slug: linux-network
+    title: Linux / 网络排错
+    url: /kb/linux-network/
+    description: 命令、日志、服务、端口、防火墙、远程访问和连通性排查。
+  - slug: automation
+    title: AutoJS / Python / 表格自动化
+    url: /kb/automation/
+    description: 可复制脚本、表格处理、真机调试、依赖与异常记录。
+  - slug: database
+    title: 数据库零基础与排错
+    url: /kb/database/
+    description: SQL 基础、查询练习、连接权限、备份恢复和常见故障。
+  - slug: playbooks
+    title: 可复用流程
+    url: /kb/playbooks/
+    description: 故障处理、巡检维护、上线验收和复盘流程。
+  - slug: learning-path
+    title: 转行学习路线
+    url: /kb/learning-path/
+    description: 实施工程师、技术支持和数据库方向的学习计划与产出。
+  - slug: archive
+    title: 旧文归档
+    url: /kb/archive/
+    description: 保留历史编程笔记、生活随笔和旧 Wiki，不做批量删除。
