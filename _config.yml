@@ -5,9 +5,9 @@ baseurl:
 url: https://bugren.github.io/
 date_format: "ordinal"
 title: bugren
-subtitle: "bugren的个人博客"
-description: "bugren的个人博客"
-keywords: bugren
+subtitle: "bugren 的个人知识库"
+description: "按真实问题、现场现象和验证结果组织的个人技术知识库。"
+keywords: "知识库,现场排错,实施工程师,技术支持,Linux,网络,Python,SQL"
 timezone: Asia/Shanghai
 encoding: "utf-8"
 side_bar_repo_limit: 5
@@ -15,12 +15,8 @@ side_bar_repo_limit: 5
 # ---------------- #
 #      Author      #
 # ---------------- #
-author: Zhuang Ma
-organization: 看电影
-organization_url: https://www.bugren.com
-github_username: mzlogin
-location: Wuhan, China
-email: chumpma@gmail.com
+author: bugren
+github_username: bugren
 
 # ---------------- #
 #    Navigation    #
@@ -33,10 +29,6 @@ navs:
   -
     href: /kb/
     label: 知识库
-
-  -
-    href: /categories/
-    label: 分类
 
   -
     href: /wiki/
@@ -84,7 +76,7 @@ collections:
         output: true
         permalink: /kb/:path/
 
-repository: mzlogin/mzlogin.github.io
+repository: bugren/bugren.github.io
 
 # ---------------- #
 #      Comments    #

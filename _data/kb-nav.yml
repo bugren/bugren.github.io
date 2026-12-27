@@ -27,7 +27,3 @@ domains:
     title: 转行学习路线
     url: /kb/learning-path/
     description: 实施工程师、技术支持和数据库方向的学习计划与产出。
-  - slug: archive
-    title: 旧文归档
-    url: /kb/archive/
-    description: 保留历史编程笔记、生活随笔和旧 Wiki，不做批量删除。

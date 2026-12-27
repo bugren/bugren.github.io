@@ -22,9 +22,13 @@ permalink: /kb/
   <strong>记录原则：</strong>先写现场现象和已确认信息，再写排查步骤；没有实测、官方手册或可靠来源支持的参数和结论，统一标记为“待验证”。
 </div>
 
+<div class="kb-rule">
+  旧博客文章已从当前版本删除，不再保留旧文归档入口；如需查阅历史版本，请使用仓库的 Git 提交历史。
+</div>
+
 <div class="kb-grid">
 {% for domain in site.data.kb_nav.domains %}
-  <a class="kb-card" href="{{ domain.url }}">
+  <a class="kb-card" href="{{ site.url }}{{ domain.url }}">
     <h3>{{ domain.title }}</h3>
     <p>{{ domain.description }}</p>
   </a>
@@ -44,4 +48,4 @@ permalink: /kb/
 - <code>reviewed</code>：结构和来源已检查，但未在当前环境复现。
 - <code>verified</code>：已实测复现，或有官方文档与可靠证据支持。
 - <code>needs-recheck</code>：环境、版本或设备可能已变化，需要重新验证。
-- <code>archived</code>：过期或被替代，仅保留追溯。
+- <code>archived</code>：知识条目的旧版本已废止，仅保留修订记录，不代表保留旧博客文章。
